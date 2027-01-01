@@ -1,5 +1,5 @@
 const asyncHandler=require("express-async-handler");
-const Chat=require('../model/chatModel');
+const Chat=require('../model/chatmodel');
 const User = require("../model/usermodel");
 const { reset } = require("colors");
 const accessChat=asyncHandler(async(req,res)=>{

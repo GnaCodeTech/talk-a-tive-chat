@@ -1,7 +1,7 @@
 const asyncHandler = require("express-async-handler");
 const Message = require("../model/messagemodel");
 const User = require("../model/usermodel");
-const Chat = require("../model/chatModel");
+const Chat = require("../model/chatmodel");
 
 const sendMessage = asyncHandler(async (req, res) => {
   const { content, chatId } = req.body;
